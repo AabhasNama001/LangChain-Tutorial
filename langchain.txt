@@ -1,0 +1,15 @@
+Langchain is basically a FRAMEWORK for building AI-Powered apps-especially ones that uses llm
+(large language model) like GPT.
+Instead of making everything from scratch, Langchain gives you 
+ready-made blocks to:
+1: Talk to AI-Models (like GPT)
+2: Remember stuffs (Short term or long term)
+3: Look things up from (Google, pdfs or databases)
+4: Do tasks step by step
+** Tum same code k sath gpt, gemini, claude kisi bhi AI Model ko
+   use kr sakte 
+
+STEPS TO USE IMPLEMENT Langchain
+1 -> Go to Langchain docs and search gemini and copy the code of
+gemini Langchain and install in your code
+{ npm install @langchain/google-genai @langchain/core }
