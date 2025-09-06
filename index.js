@@ -15,4 +15,8 @@ const promptTemplate = PromptTemplate.fromTemplate(
     jargo. Make the answer as concise as possible
     `
 );
-promptTemplate.invoke({ topic: "Express.js" });
+
+const chain = promptTemplate.pipe(model);
+chain.invoke({ topic: "react.js" }).then((response) => {
+  console.log(response.content);
+});
